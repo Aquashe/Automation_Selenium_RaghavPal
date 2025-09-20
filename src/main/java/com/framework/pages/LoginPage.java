@@ -1,6 +1,7 @@
 package com.framework.pages;
 
 import com.framework.base.BaseTest;
+import com.framework.util.Log;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -41,17 +42,20 @@ public class LoginPage extends BaseTest {
         this.driver = driver;
     }
     public static void enterUsername(String username){
-        System.out.println("Entering " + getStringTextFieldUsername() + " " + username);
+        Log.info("Entering " + getStringTextFieldUsername() + " " + username);
+        test.info("Entering " + getStringTextFieldUsername() + " " + username);
         getObjectTextFieldUsername().clear();
         getObjectTextFieldUsername().sendKeys(username);
     }
     public static void enterPassword(String password){
-        System.out.println("Entering " + getStringTextFieldPassword() + " " + password);
+        Log.info("Entering " + getStringTextFieldPassword() + " " + password);
+        test.info("Entering " + getStringTextFieldPassword() + " " + password);
         getObjectTextFieldPassword().clear();
         getObjectTextFieldPassword().sendKeys(password);
     }
     public static void clickButtonLogin(){
-        System.out.println("Click Button : "+getStringButtonLogin());
+        test.info("Clicking Button "+getStringButtonLogin() + "...");
+        Log.info("Clicking Button "+getStringButtonLogin() + "...");
         getObjectButtonLogin().click();
     }
     public static void performLoginPage(String username, String password, boolean clickButtonLogin){
