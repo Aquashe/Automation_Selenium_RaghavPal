@@ -39,6 +39,12 @@ public class BaseTest {
 
 
         if (webDriver != null) {
+            try {
+                webDriver.wait(5000);
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
+
             Log.info("Closing Browser");
             webDriver.quit();
         }

@@ -4,12 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="afda140d-7b0b-4f3b-a5a5-cdc025032fa0" name="Changes" comment="Login Page added">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/framework/util/ExtentReportManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/framework/util/Log.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/log4j2.xml" afterDir="false" />
+    <list default="true" id="afda140d-7b0b-4f3b-a5a5-cdc025032fa0" name="Changes" comment="Reports and Screenshots Added">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/framework/pages/HomePage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/framework/base/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/framework/base/BaseTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/framework/pages/LoginPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/framework/pages/LoginPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/tests/LoginTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/LoginTest.java" afterDir="false" />
@@ -128,7 +125,15 @@
       <option name="project" value="LOCAL" />
       <updated>1758350302057</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Reports and Screenshots Added">
+      <option name="closed" value="true" />
+      <created>1758371891291</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1758371891291</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -145,6 +150,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Project created" />
     <MESSAGE value="Login Page added" />
-    <option name="LAST_COMMIT_MESSAGE" value="Login Page added" />
+    <MESSAGE value="Reports and Screenshots Added" />
+    <option name="LAST_COMMIT_MESSAGE" value="Reports and Screenshots Added" />
   </component>
 </project>
